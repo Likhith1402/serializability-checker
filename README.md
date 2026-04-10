@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+# serializability-checker
+=======
 # Serializability Checker
 
 ## Project Overview
@@ -50,3 +53,4 @@ python src/main.py
 - Likhith → Parser + Conflict Detection
 - Supriya → Graph + Cycle Detection
 - Siri → Testing + Documentation
+>>>>>>> likhith-parser-conflicts
